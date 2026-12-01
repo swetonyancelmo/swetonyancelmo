@@ -7,7 +7,7 @@ Olá, meu nome é Swetony Ancelmo. Sou um desenvolvedor full-stack brasileiro co
 #### Tecnologias
 
 <p>
-  <img src="https://skillicons.dev/icons?i=java,spring,nestjs,ts,nextjs,react,docker,redis,kafka,postgres" alt="Java, Spring Boot, NestJS, TypeScript, Next.js, React, Docker, Redis, Kafka, PostgreSQL"/>
+  <img src="https://skillicons.dev/icons?i=java,spring,nestjs,nodejs,ts,graphql,nextjs,react,py,postgres,redis,kafka,docker,githubactions,linux" alt="Java, Spring Boot, NestJS, Node.js, TypeScript, GraphQL, Next.js, React, Python, PostgreSQL, Redis, Kafka, Docker, GitHub Actions, Linux"/>
 </p>
 
 #### Contato
