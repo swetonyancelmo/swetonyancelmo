@@ -1,5 +1,7 @@
 ## Swetony Ancelmo
 
+`Desenvolvedor Full-Stack` `Foco em Backend` `Limoeiro - PE`
+
 Olá, meu nome é Swetony Ancelmo. Sou um desenvolvedor full-stack brasileiro com foco em backend e estudo Análise e Desenvolvimento de Sistemas. Não me interesso só por código que funciona; me interesso por entender o porquê de cada decisão técnica e pelos trade-offs que vêm com ela.
 
 #### Tecnologias
