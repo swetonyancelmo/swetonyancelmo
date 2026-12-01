@@ -1,14 +1,12 @@
 ## Swetony Ancelmo
 
-`Desenvolvedor Full-Stack` · `Estagiário na Marques Consult` · `Limoeiro, PE`
+Olá, meu nome é Swetony Ancelmo. Sou um desenvolvedor full-stack brasileiro com foco em backend e estudo Análise e Desenvolvimento de Sistemas. Não me interesso só por código que funciona; me interesso por entender o porquê de cada decisão técnica e pelos trade-offs que vêm com ela.
 
-Trabalho numa plataforma de indicadores de saúde pública usada por cerca de 80 municípios, com APIs GraphQL em NestJS, telas em Next.js e pipelines de dados com Python, Kafka e ClickHouse. Curso Análise e Desenvolvimento de Sistemas na UNIBRA (conclusão em 2027).
+#### Tecnologias
 
-Gosto de discutir trade-offs de arquitetura, registro minhas decisões em ADRs e uso IA como ferramenta, sempre com revisão e testes.
-
-- Backend, APIs, pipelines de dados, arquitetura.
-- TypeScript, NestJS, GraphQL, Java, Spring Boot, Python, Next.js, React.
-- PostgreSQL, ClickHouse, Kafka, Redis, Docker, GitHub Actions, Linux.
+<p>
+  <img src="https://skillicons.dev/icons?i=java,spring,nestjs,ts,nextjs,react,docker,redis,kafka,postgres" alt="Java, Spring Boot, NestJS, TypeScript, Next.js, React, Docker, Redis, Kafka, PostgreSQL"/>
+</p>
 
 #### Contato
 
